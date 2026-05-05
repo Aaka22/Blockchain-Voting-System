@@ -1,0 +1,50 @@
+{
+  "name": "projecteth",
+  "version": "1.0.0",
+  "main": "server.js",
+  "dependencies": {
+    "@truffle/hdwallet-provider": "^2.1.15",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.18.3",
+    "chart.js": "^2.8.0",
+    "chartjs": "^0.3.24",
+    "chartjs-plugin-annotation": "^0.5.7",
+    "dotenv": "^8.2.0",
+    "express": "^4.16.4",
+    "fs-extra": "^7.0.1",
+    "ganache-cli": "^6.4.1",
+    "ipfs-api": "^26.1.2",
+    "js-cookie": "^2.2.0",
+    "mongoose": "^5.5.1",
+    "next": "^14.2.0",
+    "nodemailer": "^6.1.0",
+    "path": "^0.12.7",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^2.7.6",
+    "react-dom": "^18.2.0",
+    "react-helmet": "^6.1.0",
+    "semantic-ui-css": "^2.4.1",
+    "semantic-ui-react": "^2.1.4",
+    "solc": "^0.4.25",
+    "web3": "^1.10.0"
+  },
+  "devDependencies": {
+    "mocha": "^6.1.4"
+  },
+  "scripts": {
+    "test": "mocha",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "A blockchain-based E-voting system, created for the final year project of my college, with the help of my Project partners, Sayyam Gada and Charmee Mehta.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mehtaAnsh/BlockChainVoting-Private.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mehtaAnsh/BlockChainVoting-Private/issues"
+  },
+  "homepage": "https://github.com/mehtaAnsh/BlockChainVoting-Private#readme"
+}
